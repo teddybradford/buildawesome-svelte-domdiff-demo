@@ -1,0 +1,28 @@
+{
+  "name": "buildawesome-svelte-domdiff-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "",
+  "keywords": [],
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "buildawesome --serve --incremental --quiet",
+    "build": "buildawesome",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@11ty/is-land": "^5.3.0"
+  },
+  "devDependencies": {
+    "@11ty/eleventy-plugin-vite": "^8.0.0",
+    "@awesome.me/buildawesome": "^4.0.0-alpha.13",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "oxfmt": "^0.82.0",
+    "svelte": "^5.60.2",
+    "vite": "^8.4.2"
+  },
+  "patchedDependencies": {
+    "@11ty/eleventy-plugin-vite@8.0.0": "patches/@11ty/eleventy-plugin-vite@8.0.0.patch"
+  }
+}
